@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Split Excel To PDF — User Guide</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      color: #222;
+      background: #f5f6f8;
+    }
+
+    header {
+      background: #1e4d92;
+      color: #fff;
+      padding: 36px 48px 28px;
+    }
+    header h1 { font-size: 2rem; font-weight: 700; }
+    header p  { margin-top: 6px; opacity: 0.85; font-size: 1rem; }
+
+    main {
+      max-width: 860px;
+      margin: 40px auto;
+      padding: 0 24px 60px;
+    }
+
+    section { margin-bottom: 48px; }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #1e4d92;
+      border-bottom: 2px solid #1e4d92;
+      padding-bottom: 6px;
+      margin-bottom: 16px;
+    }
+
+    h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 20px 0 8px;
+      color: #333;
+    }
+
+    p { margin-bottom: 12px; }
+
+    ul, ol {
+      padding-left: 24px;
+      margin-bottom: 12px;
+    }
+    li { margin-bottom: 6px; }
+
+    .steps { counter-reset: step; list-style: none; padding-left: 0; }
+    .steps li {
+      counter-increment: step;
+      display: flex;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .steps li::before {
+      content: counter(step);
+      flex-shrink: 0;
+      width: 32px;
+      height: 32px;
+      background: #1e4d92;
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-top: 2px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 16px;
+      font-size: 0.95rem;
+    }
+    th {
+      background: #1e4d92;
+      color: #fff;
+      text-align: left;
+      padding: 10px 14px;
+    }
+    td { padding: 9px 14px; border-bottom: 1px solid #dde2ea; }
+    tr:nth-child(even) td { background: #f0f3f8; }
+
+    .tree {
+      font-family: 'Courier New', monospace;
+      font-size: 0.9rem;
+      background: #1a1a2e;
+      color: #a8d8a8;
+      padding: 20px 24px;
+      border-radius: 8px;
+      line-height: 1.8;
+      overflow-x: auto;
+    }
+
+    .note {
+      background: #fff8e1;
+      border-left: 4px solid #f9a825;
+      padding: 12px 16px;
+      border-radius: 4px;
+      font-size: 0.93rem;
+      margin-bottom: 12px;
+    }
+    .note strong { color: #e65100; }
+
+    .req-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .req-card {
+      background: #fff;
+      border: 1px solid #dde2ea;
+      border-radius: 8px;
+      padding: 16px 20px;
+    }
+    .req-card .icon { font-size: 1.6rem; margin-bottom: 8px; }
+    .req-card h3 { margin: 0 0 4px; font-size: 0.95rem; color: #1e4d92; }
+    .req-card p  { margin: 0; font-size: 0.88rem; color: #555; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Split Excel To PDF</h1>
+  <p>Automatically split an Excel workbook by person and export individual PDF &amp; Excel files.</p>
+</header>
+
+<main>
+
+  <!-- Requirements -->
+  <section>
+    <h2>Requirements</h2>
+    <div class="req-grid">
+      <div class="req-card">
+        <div class="icon">🪟</div>
+        <h3>Windows OS</h3>
+        <p>The application runs on Windows only.</p>
+      </div>
+      <div class="req-card">
+        <div class="icon">📊</div>
+        <h3>Microsoft Excel</h3>
+        <p>Excel must be installed. The program uses Office Interop to open and export files.</p>
+      </div>
+      <div class="req-card">
+        <div class="icon">⚙️</div>
+        <h3>.NET Framework 4.8</h3>
+        <p>Pre-installed on Windows 10/11. No extra installation needed in most cases.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to use -->
+  <section>
+    <h2>How to Use</h2>
+    <ol class="steps">
+      <li>
+        <div>
+          <strong>Prepare your Excel file</strong><br />
+          Make sure your workbook follows the required column layout (see below). Each sheet will be processed independently.
+        </div>
+      </li>
+      <li>
+        <div>
+          <strong>Place the file in the Input folder</strong><br />
+          Copy your <code>.xlsx</code> file into the <code>Input\</code> folder located next to <code>8.SpitExcelToPdf.exe</code>.
+        </div>
+      </li>
+      <li>
+        <div>
+          <strong>Run the program</strong><br />
+          Double-click <code>8.SpitExcelToPdf.exe</code> or run <code>Start.bat</code>. A console window will open and show progress.
+        </div>
+      </li>
+      <li>
+        <div>
+          <strong>Collect your output</strong><br />
+          When the program finishes, open the <code>Output\</code> folder. Each person has their own subfolder containing a PDF and an Excel file.
+        </div>
+      </li>
+    </ol>
+    <div class="note">
+      <strong>Note:</strong> The input <code>.xlsx</code> file is <strong>deleted</strong> from the Input folder after processing. Keep a backup copy elsewhere before running.
+    </div>
+  </section>
+
+  <!-- Excel format -->
+  <section>
+    <h2>Required Excel Format</h2>
+    <p>Rows <strong>1 and 2</strong> are treated as headers and are always included in every exported file. Data rows start at <strong>row 3</strong>.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Column</th>
+          <th>Content</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>A</strong></td>
+          <td>Any data</td>
+          <td>Used only to detect the last row. When column A is empty, the program stops reading.</td>
+        </tr>
+        <tr>
+          <td><strong>C</strong></td>
+          <td>First name</td>
+          <td>Used to build the output file and folder name.</td>
+        </tr>
+        <tr>
+          <td><strong>D</strong></td>
+          <td>Last name</td>
+          <td>Used to build the output file and folder name.</td>
+        </tr>
+        <tr>
+          <td><strong>E</strong></td>
+          <td>Full name</td>
+          <td>Used to group rows belonging to the same person.</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="note">
+      <strong>Tip:</strong> If the same person appears on multiple rows (e.g., attended multiple sessions), all their rows are grouped together into one output file.
+    </div>
+  </section>
+
+  <!-- Output structure -->
+  <section>
+    <h2>Output Structure</h2>
+    <p>Files are saved under the <code>Output\</code> folder next to the <code>.exe</code>, organised as follows:</p>
+    <div class="tree">
+Output\<br>
+&nbsp;&nbsp;└─ &lt;Excel filename&gt;\<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ &lt;Sheet name&gt;\<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ Mr.Firstname Lastname\<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ Mr.Firstname Lastname.pdf<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ Mr.Firstname Lastname.xlsx
+    </div>
+    <h3>Example</h3>
+    <div class="tree">
+Output\<br>
+&nbsp;&nbsp;└─ PTTEP E-Learning Course 2025 - Total\<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ Sheet1\<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ Mr.John Smith\<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├─ Mr.John Smith.pdf<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;└─ Mr.John Smith.xlsx<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ Mr.Jane Doe\<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ Mr.Jane Doe.pdf<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ Mr.Jane Doe.xlsx
+    </div>
+  </section>
+
+  <!-- Troubleshooting -->
+  <section>
+    <h2>Troubleshooting</h2>
+    <table>
+      <thead>
+        <tr><th>Problem</th><th>Likely Cause</th><th>Solution</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>"File not found" message</td>
+          <td>No <code>.xlsx</code> files in the Input folder</td>
+          <td>Make sure the file is in <code>Input\</code> and is not open in Excel.</td>
+        </tr>
+        <tr>
+          <td>Program crashes on open</td>
+          <td>Microsoft Excel is not installed</td>
+          <td>Install Microsoft Excel and try again.</td>
+        </tr>
+        <tr>
+          <td>Empty output files</td>
+          <td>Column A is empty in data rows</td>
+          <td>Ensure every data row has a value in column A so the program can detect them.</td>
+        </tr>
+        <tr>
+          <td>Wrong person name in filename</td>
+          <td>Columns C or D contain unexpected spacing or casing</td>
+          <td>The program trims whitespace and applies Title Case automatically. Check for merged cells or hidden characters.</td>
+        </tr>
+        <tr>
+          <td>Input file not deleted</td>
+          <td>Processing error occurred before completion</td>
+          <td>Check the console output for error messages and ensure the file is not locked by another application.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</main>
+</body>
+</html>

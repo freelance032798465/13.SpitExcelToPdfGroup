@@ -1,0 +1,32 @@
+D:\Server Svn\Freelance\8.SpitExcelToPdf\8.SpitExcelToPdf\bin\Debug\8.SpitExcelToPdf.exe.config
+D:\Server Svn\Freelance\8.SpitExcelToPdf\8.SpitExcelToPdf\bin\Debug\8.SpitExcelToPdf.exe
+D:\Server Svn\Freelance\8.SpitExcelToPdf\8.SpitExcelToPdf\bin\Debug\8.SpitExcelToPdf.pdb
+D:\Server Svn\Freelance\8.SpitExcelToPdf\8.SpitExcelToPdf\obj\Debug\8.SpitExcelToPdf.csproj.AssemblyReference.cache
+D:\Server Svn\Freelance\8.SpitExcelToPdf\8.SpitExcelToPdf\obj\Debug\8.SpitExcelToPdf.csproj.CoreCompileInputs.cache
+D:\Server Svn\Freelance\8.SpitExcelToPdf\8.SpitExcelToPdf\obj\Debug\8.SpitEx.DC30AC36.Up2Date
+D:\Server Svn\Freelance\8.SpitExcelToPdf\8.SpitExcelToPdf\obj\Debug\8.SpitExcelToPdf.exe
+D:\Server Svn\Freelance\8.SpitExcelToPdf\8.SpitExcelToPdf\obj\Debug\8.SpitExcelToPdf.pdb
+D:\ssssss\8.SpitExcelToPdf\8.SpitExcelToPdf\bin\Debug\8.SpitExcelToPdf.exe.config
+D:\ssssss\8.SpitExcelToPdf\8.SpitExcelToPdf\bin\Debug\8.SpitExcelToPdf.exe
+D:\ssssss\8.SpitExcelToPdf\8.SpitExcelToPdf\bin\Debug\8.SpitExcelToPdf.pdb
+D:\ssssss\8.SpitExcelToPdf\8.SpitExcelToPdf\obj\Debug\8.SpitExcelToPdf.csproj.AssemblyReference.cache
+D:\ssssss\8.SpitExcelToPdf\8.SpitExcelToPdf\obj\Debug\8.SpitExcelToPdf.csproj.CoreCompileInputs.cache
+D:\ssssss\8.SpitExcelToPdf\8.SpitExcelToPdf\obj\Debug\8.SpitEx.DC30AC36.Up2Date
+D:\ssssss\8.SpitExcelToPdf\8.SpitExcelToPdf\obj\Debug\8.SpitExcelToPdf.exe
+D:\ssssss\8.SpitExcelToPdf\8.SpitExcelToPdf\obj\Debug\8.SpitExcelToPdf.pdb
+D:\Support\8.SpitExcelToPdf\8.SpitExcelToPdf\bin\Debug\8.SpitExcelToPdf.exe.config
+D:\Support\8.SpitExcelToPdf\8.SpitExcelToPdf\bin\Debug\8.SpitExcelToPdf.exe
+D:\Support\8.SpitExcelToPdf\8.SpitExcelToPdf\bin\Debug\8.SpitExcelToPdf.pdb
+D:\Support\8.SpitExcelToPdf\8.SpitExcelToPdf\obj\Debug\8.SpitExcelToPdf.csproj.AssemblyReference.cache
+D:\Support\8.SpitExcelToPdf\8.SpitExcelToPdf\obj\Debug\8.SpitExcelToPdf.csproj.CoreCompileInputs.cache
+D:\Support\8.SpitExcelToPdf\8.SpitExcelToPdf\obj\Debug\8.SpitEx.DC30AC36.Up2Date
+D:\Support\8.SpitExcelToPdf\8.SpitExcelToPdf\obj\Debug\8.SpitExcelToPdf.exe
+D:\Support\8.SpitExcelToPdf\8.SpitExcelToPdf\obj\Debug\8.SpitExcelToPdf.pdb
+D:\Server Svn\Freelance\13.SpitExcelToPdfGroup\8.SpitExcelToPdf\bin\Debug\8.SpitExcelToPdf.exe.config
+D:\Server Svn\Freelance\13.SpitExcelToPdfGroup\8.SpitExcelToPdf\bin\Debug\8.SpitExcelToPdf.exe
+D:\Server Svn\Freelance\13.SpitExcelToPdfGroup\8.SpitExcelToPdf\bin\Debug\8.SpitExcelToPdf.pdb
+D:\Server Svn\Freelance\13.SpitExcelToPdfGroup\8.SpitExcelToPdf\obj\Debug\8.SpitExcelToPdf.csproj.AssemblyReference.cache
+D:\Server Svn\Freelance\13.SpitExcelToPdfGroup\8.SpitExcelToPdf\obj\Debug\8.SpitExcelToPdf.csproj.CoreCompileInputs.cache
+D:\Server Svn\Freelance\13.SpitExcelToPdfGroup\8.SpitExcelToPdf\obj\Debug\8.SpitEx.DC30AC36.Up2Date
+D:\Server Svn\Freelance\13.SpitExcelToPdfGroup\8.SpitExcelToPdf\obj\Debug\8.SpitExcelToPdf.exe
+D:\Server Svn\Freelance\13.SpitExcelToPdfGroup\8.SpitExcelToPdf\obj\Debug\8.SpitExcelToPdf.pdb
